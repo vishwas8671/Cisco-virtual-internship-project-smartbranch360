@@ -61,8 +61,8 @@ export const Sidebar: React.FC<SidebarProps> = ({ className = "" }) => {
             OP
           </div>
           <div className="overflow-hidden">
-            <p className="text-xs font-semibold text-slate-300 truncate">Operations Admin</p>
-            <p className="text-[10px] text-slate-500 font-medium">Virtual Intern 2026</p>
+            <p className="text-xs font-semibold text-slate-300 truncate">Vishwas - CSE(AIML)</p>
+            <p className="text-[10px] text-slate-500 font-medium">ABES Engineering College</p>
           </div>
         </div>
       </div>

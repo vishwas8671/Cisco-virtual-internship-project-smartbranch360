@@ -62,6 +62,9 @@ SmartBranch 360 is an enterprise-grade Network Operations Center (NOC) and autom
 
 ## 4. How to Run the Project Locally
 
+Project Live Link : https://smartbranch360.onrender.com/dashboard
+Project Github Repository : https://github.com/vishwas8671/Cisco-virtual-internship-project-smartbranch360
+
 ### Prerequisites
 * Python 3.10+
 * Node.js 18+ and npm

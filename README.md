@@ -62,8 +62,8 @@ SmartBranch 360 is an enterprise-grade Network Operations Center (NOC) and autom
 
 ## 4. How to Run the Project Locally
 
-Project Live Link : https://smartbranch360.onrender.com/dashboard
-Project Github Repository : https://github.com/vishwas8671/Cisco-virtual-internship-project-smartbranch360
+* Project Live Link : https://smartbranch360.onrender.com/dashboard
+* Project Github Repository : https://github.com/vishwas8671/Cisco-virtual-internship-project-smartbranch360
 
 ### Prerequisites
 * Python 3.10+
@@ -116,6 +116,35 @@ python -m pytest
 ```
 
 ---
+
+## Project Resources
+
+### Cisco Packet Tracer Solution
+The complete Cisco Packet Tracer network implementation is provided in:
+
+`Cisco_SmartBranch360.pkt`
+
+It contains the configured network topology, VLANs, trunking, router-on-a-stick configuration, DHCP configuration, and connected network devices.
+
+### Industry Problem Statement – Summary
+The project summary document is available here:
+
+`Industry_Problem_Summary.pdf`
+
+### Live Application
+[SmartBranch 360 Dashboard](https://smartbranch360.onrender.com/dashboard)
+
+### Source Code
+The source code for the frontend and backend is included in this submission package.
+
+### GitHub Repository
+[SmartBranch 360 – GitHub](https://github.com/vishwas8671/Cisco-virtual-internship-project-smartbranch360)
+
+* [Download Cisco Packet Tracer File](./Cisco_SmartBranch360.pkt)
+
+* [View Project Summary](./Industry_Problem_Summary.pdf)
+
+
 
 ## 5. Cisco Packet Tracer Integration Guide
 

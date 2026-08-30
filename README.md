@@ -124,12 +124,16 @@ The complete Cisco Packet Tracer network implementation is provided in:
 
 `Cisco_SmartBranch360.pkt`
 
+* [Download Cisco Packet Tracer File](./Cisco_SmartBranch360.pkt)
+
 It contains the configured network topology, VLANs, trunking, router-on-a-stick configuration, DHCP configuration, and connected network devices.
 
 ### Industry Problem Statement – Summary
 The project summary document is available here:
 
 `Industry_Problem_Summary.pdf`
+
+* [View Project Summary](./Industry_Problem_Summary.pdf)
 
 ### Live Application
 [SmartBranch 360 Dashboard](https://smartbranch360.onrender.com/dashboard)
@@ -140,9 +144,6 @@ The source code for the frontend and backend is included in this submission pack
 ### GitHub Repository
 [SmartBranch 360 – GitHub](https://github.com/vishwas8671/Cisco-virtual-internship-project-smartbranch360)
 
-* [Download Cisco Packet Tracer File](./Cisco_SmartBranch360.pkt)
-
-* [View Project Summary](./Industry_Problem_Summary.pdf)
 
 
 

@@ -1,0 +1,22 @@
+# Python Environment
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/smartbranch360.db
+
+# Frontend Node Modules
+node_modules/
+.npm/
+package-lock.json
+
+# Local IDE/Environment settings
+.env
+.gemini/
+.agents/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

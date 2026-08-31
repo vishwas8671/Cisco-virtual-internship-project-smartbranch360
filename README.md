@@ -4,6 +4,8 @@
 
 SmartBranch 360 is an enterprise-grade Network Operations Center (NOC) and automated network assurance platform built for the **Cisco Virtual Internship 2026** submission. It imports Cisco IOS configurations, validates them against a YAML-defined baseline network specification, diagnoses configuration drifts/faults, provides interactive remediation scripts, and exports comprehensive compliance audit reports.
 
+
+
 ---
 
 ## 1. System Architecture
